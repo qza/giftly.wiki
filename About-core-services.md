@@ -1,0 +1,3 @@
+Spring cloud and Netflix OSS
+
+Giftly uses Spring cloud and Netflix OSS components as core services. [Eureka](https://github.com/Netflix/eureka) server enables instance discovery. [Zuul](https://github.com/Netflix/zuul) acts as gateway for main service instances that process requests in backend. [Ribbon](https://github.com/Netflix/ribbon) performs round-robin balancing of GET requests between service instances.
